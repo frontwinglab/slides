@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI時代のスキルの価値 スライド</title>
+<meta name="description" content="「やり方を知っている」だけでは、差がつかない"><meta property="og:title" content="AI時代のスキルの価値"><meta property="og:description" content="「やり方を知っている」だけでは、差がつかない">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap">
+<style>
+:root{color-scheme:light}html,body{height:100%}body{margin:0;background:#10223A;overflow:hidden;display:flex;flex-direction:column}
+#deck{flex:1;min-height:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+#deck::-webkit-scrollbar{display:none}
+.page{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;position:relative;overflow:hidden}
+section{position:absolute;left:50%;top:50%;width:1080px;height:1920px;overflow:hidden;transform:translate(-50%,-50%) scale(var(--k,.3))}
+nav{flex:none;height:52px;display:flex;align-items:center;justify-content:center;gap:8px;color:#F7FBFE;font:700 15px "Zen Kaku Gothic New",sans-serif;padding:0 8px}
+nav button{font:inherit;color:inherit;background:none;border:0;min-width:56px;height:44px;cursor:pointer;border-radius:8px}
+nav button:disabled{opacity:.3}nav button:focus-visible,#deck:focus-visible{outline:3px solid #FF7A1A;outline-offset:-3px}
+#n{min-width:64px;text-align:center}#mode{position:absolute;right:8px}nav svg{width:26px;height:26px;display:block;margin:auto}
+</style><style>
+section{padding:112px 88px;box-sizing:border-box;font-family:'Zen Kaku Gothic New',Arial,sans-serif;font-weight:500;color:#10223A;background:#F7FBFE}
+.sky{background:#4FB3E8}
+.pale{background:#DDF1FC}
+h1{margin:0;font-size:116px;line-height:1.2;font-weight:900}
+h2{margin:0;font-size:78px;line-height:1.25;font-weight:900}
+h3{margin:0;font-size:54px;line-height:1.3;font-weight:900}
+p{margin:0;font-size:40px;line-height:1.55}
+.lead{margin-top:44px;font-size:44px;font-weight:700}
+
+.steps{display:flex;flex-direction:column;align-items:center;gap:26px;margin-top:64px}
+.step{width:904px;box-sizing:border-box;padding:50px 52px;display:flex;flex-direction:column;gap:16px;}
+.s1{background:#4FB3E8}
+.s2{background:#0A3557;color:#F7FBFE;}
+.s3{background:#FF7A1A;}
+
+.ledge{position:absolute;height:150px;box-sizing:border-box;padding-left:44px;display:flex;align-items:center}
+.ledge p{font-size:56px;font-weight:900;line-height:1.2;white-space:nowrap}
+.dry{background:#FF7A1A;color:#10223A}
+.wet{background:#0A3557;color:#DDF1FC}
+.sea{position:absolute;left:0;width:1080px;background:#0D6FAE;color:#F7FBFE;box-sizing:border-box}
+
+.row{display:flex;gap:0;margin-top:14px}
+.cell{width:452px;box-sizing:border-box;padding:40px 28px}
+.cell p{font-size:36px;line-height:1.45}
+.ai{background:#DDF1FC}
+.hum{background:#FF7A1A}
+.hum p{font-weight:700}
+.job{margin-top:46px;font-size:50px}
+.key{display:flex;margin-top:40px}
+.key p{width:452px;font-size:34px;font-weight:900;padding-left:28px;box-sizing:border-box}
+
+.todo{display:flex;flex-direction:column;gap:36px;margin-top:64px}
+.do p{font-size:44px}
+.do{background:#F7FBFE;padding:56px 48px;display:flex;flex-direction:column;gap:16px;}
+.d2{}.d3{}.d4{}
+.foot{position:absolute;left:88px;bottom:64px;width:904px;font-size:32px;line-height:1.4}
+
+[data-theme=dark] section{background:#0B1726;color:#E9F2FA}[data-theme=dark] .sky{background:#124A6E}[data-theme=dark] .pale{background:#12263B}
+[data-theme=dark] .s1{background:#124A6E}[data-theme=dark] .s2,[data-theme=dark] .wet{background:#061F35}[data-theme=dark] .ai{background:#1B3650}[data-theme=dark] .do{background:#0B1726}
+[data-theme=dark] :is(.s3,.hum,.dry,.d4,#rising .ledge){color:#10223A}
+</style></head><body>
+<div id="deck" tabindex="0" aria-label="スライド"><div class="page"><section id="cover" class="sky">
+<svg aria-hidden="true" width="1080" height="1020" viewBox="0 -80 1080 1020" style="position:absolute;left:0;top:900px">
+<circle cx="190" cy="190" r="92" fill="#DDF1FC"/>
+<rect x="760" y="250" width="320" height="700" fill="#FF7A1A"/><rect x="760" y="250" width="44" height="700" fill="#D95F08"/>
+<rect x="500" y="420" width="260" height="530" fill="#FF9A4D"/><rect x="500" y="420" width="44" height="530" fill="#E27A2C"/>
+<rect x="240" y="650" width="260" height="300" fill="#0A3557"/>
+<ellipse cx="935" cy="252" rx="86" ry="12" fill="#D95F08"/>
+<path d="M898 250v-92h30v92zM942 250v-92h30v92z" fill="#10223A"/>
+<path d="M885 60q50-26 100 0l10 110H875Z" fill="#F7FBFE"/>
+<path d="M888 70l-52 62 18 16 50-46zM982 66l44-74-20-12-46 66z" fill="#F7FBFE"/>
+<circle cx="935" cy="8" r="42" fill="#F6C9A4"/><path d="M892 6q2-50 46-48 40 2 40 44-40-4-52-22-10 20-34 26Z" fill="#10223A"/>
+<path d="M0 580q45-34 90 0t90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0V940H0Z" fill="#0D6FAE" fill-opacity=".88"/>
+<path d="M0 690q45-28 90 0t90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0V940H0Z" fill="#0A5488" fill-opacity=".85"/>
+</svg>
+<h1>「やり方を<br>知っている」<br>だけでは、<br>差がつかない</h1>
+<p class="lead" style="width:904px">AIで、デジタルの知識や技術の価値が<br>大きく下がっています。</p>
+
+</section></div>
+<div class="page"><section id="why">
+<h2>なぜ価値が<br>下がるのか</h2>
+<div class="steps">
+<div class="step s1"><h3>ノウハウが世界中で<br>共有される</h3><p>撮影や演出のコツまで、<br>公開されてすぐに広まる。</p></div>
+<svg aria-hidden="true" viewBox="0 0 10 10" preserveAspectRatio="none" style="width:72px;height:72px;flex:none"><path d="M3 0H7V5H10L5 10 0 5H3Z" fill="currentColor"/></svg>
+<div class="step s2"><h3>AIがそれを<br>使えるようになる</h3><p>AIは短い間隔で新しくなり、<br>できることが増えていく。</p></div>
+<svg aria-hidden="true" viewBox="0 0 10 10" preserveAspectRatio="none" style="width:72px;height:72px;flex:none"><path d="M3 0H7V5H10L5 10 0 5H3Z" fill="currentColor"/></svg>
+<div class="step s3"><h3>知っているだけでは<br>差がつかない</h3><p>長く学んだ人だけの技術が、<br>誰でも頼める作業になる。</p></div>
+</div>
+
+</section></div>
+<div class="page"><section id="waterline" class="pale">
+<h2>価値は、AIにできる<br>範囲の外に残る</h2>
+<svg aria-hidden="true" width="1080" height="960" viewBox="0 0 1080 960" style="position:absolute;left:0;top:960px"><path d="M0 36q45-34 90 0t90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0V960H0Z" fill="#0D6FAE"/></svg>
+<div class="ledge dry" style="left:460px;top:470px;width:620px"><p>結果に責任を持つ</p></div>
+<div class="ledge dry" style="left:390px;top:634px;width:690px"><p>何を作るか決める</p></div>
+<div class="ledge dry" style="left:320px;top:798px;width:760px"><p>良し悪しを見分ける</p></div>
+<div class="ledge wet" style="left:250px;top:1030px;width:830px"><p>決まった形に仕上げる</p></div>
+<div class="ledge wet" style="left:180px;top:1194px;width:900px"><p>ソフトを操作できる</p></div>
+<div class="ledge wet" style="left:110px;top:1358px;width:970px"><p>やり方を知っている</p></div>
+<p style="position:absolute;left:88px;top:490px;width:340px;font-weight:900;font-size:44px;line-height:1.35">人の価値に<br>なるもの</p>
+<h3 style="position:absolute;left:88px;top:1590px;width:904px;color:#F7FBFE">水の中は、AIにできる範囲</h3>
+<p style="position:absolute;left:88px;top:1680px;width:904px;color:#F7FBFE">あれば役に立つが、それだけでは<br>他の人との差になりにくい。</p>
+
+</section></div>
+<div class="page"><section id="jobs">
+<h2>仕事ごとに見ると、<br>こう分かれる</h2>
+<div class="key"><p>AIに任せやすい</p><p>人が受け持つ</p></div>
+<h3 class="job">演出</h3>
+<div class="row"><div class="cell ai"><p>カット割りの案出し、撮影効果の付け方</p></div><div class="cell hum"><p>どの場面で何を感じさせるかを決める</p></div></div>
+<h3 class="job">グラフィック</h3>
+<div class="row"><div class="cell ai"><p>下絵、色ちがい、背景のバリエーション</p></div><div class="cell hum"><p>作品の絵として通すかどうかを決める</p></div></div>
+<h3 class="job">スクリプト（ゲームへの組み込み）</h3>
+<div class="row"><div class="cell ai"><p>決まった書式での組み込み、ミスの洗い出し</p></div><div class="cell hum"><p>間やテンポが気持ちいいかを判断する</p></div></div>
+<h3 class="job">ローカライズ</h3>
+<div class="row"><div class="cell ai"><p>最初の翻訳、用語や表記のチェック</p></div><div class="cell hum"><p>そのキャラクターらしい言葉かを判断する</p></div></div>
+<p class="foot">考え方をつかむための例です。<br>自分の仕事に置きかえて考えてください。</p>
+
+</section></div>
+<div class="page"><section id="kanshu" class="pale">
+<h2>監修も、<br>知識の仕事</h2>
+<p class="lead">監修の依頼が来るのは、<br>その会社に権利があるから。<br>担当者個人の詳しさだけに<br>頼る仕事ではなくなってきている。</p>
+<div class="steps">
+<div class="step s2"><p style="font-size:34px;font-weight:700">AIに任せやすい</p><h3>作品と合っているかの確認</h3><p>設定、口調、表記も知識のひとつ。<br>資料をAIに読ませれば、<br>ほかの人でも確認できる。</p></div>
+<div class="step s3"><p style="font-size:34px;font-weight:700">権利を持つ会社が受け持つ</p><h3>最終のOKを出す</h3><p>権利を持つ会社としての役割。<br>最後は人が目を通して決める。</p></div>
+</div>
+
+</section></div>
+<div class="page"><section id="rising" class="pale">
+<h2>水の上の仕事も、<br>ずっと安全ではない</h2>
+<div class="ledge dry" style="left:320px;top:440px;width:760px;height:230px"><p>良し悪しを見分ける</p></div>
+<svg aria-hidden="true" width="1080" height="1320" viewBox="0 0 1080 1320" style="position:absolute;left:0;top:600px"><path d="M0 36q45-34 90 0t90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0V1320H0Z" fill="#0D6FAE"/></svg>
+<svg aria-hidden="true" viewBox="0 0 10 10" preserveAspectRatio="none" style="position:absolute;left:120px;top:440px;width:100px;height:140px;flex:none"><path d="M3 10H7V5H10L5 0 0 5H3Z" fill="#0D6FAE"/></svg>
+<p style="position:absolute;left:88px;top:730px;width:904px;color:#F7FBFE;font-size:44px">AIにできる範囲は、これからも広がる。<br>見分ける目は、手を動かして身につく力。<br>作業をAIに任せるなら、<br>意識して鍛える必要がある。</p>
+<h3 style="position:absolute;left:88px;top:1120px;width:904px;color:#F7FBFE">目の鍛え方</h3>
+<div class="ledge" style="left:88px;top:1230px;width:904px;background:#F7FBFE"><p>たくさん出す</p></div>
+<div class="ledge" style="left:88px;top:1410px;width:904px;background:#F7FBFE"><p>並べて見比べる</p></div>
+<div class="ledge" style="left:88px;top:1590px;width:904px;background:#FF7A1A"><p>良い理由を言葉にする</p></div>
+
+</section></div>
+<div class="page"><section id="todo" class="sky">
+<h2>今日からやること</h2>
+<div class="todo">
+<div class="do"><h3>AIを毎日さわる</h3><p>英会話と同じで、<br>上達は使った量で決まる。</p></div>
+<div class="do d2"><h3>まずAIに聞く</h3><p>わからないことは、<br>人に聞く前に一度AIに聞く。</p></div>
+<div class="do d3"><h3>作業を1つ置きかえる</h3><p>毎週くり返している作業から選ぶ。</p></div>
+<div class="do d4" style="background:#FF7A1A"><h3>「自分は何を決める人か」<br>を言えるようにする</h3><p>作業の名前ではなく、<br>判断する内容で考える。</p></div>
+</div>
+<p class="foot">2026年12月</p>
+
+</section></div></div>
+<nav><button id="prev" type="button" aria-label="前へ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M15 4l-8 8 8 8"/></svg></button><span id="n"></span><button id="next" type="button" aria-label="次へ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M9 4l8 8-8 8"/></svg></button><button id="mode" type="button"></button></nav>
+<script>{
+const $=i=>document.getElementById(i),d=$('deck'),N=d.children.length,r=document.documentElement;let c=0;
+const show=()=>{$('n').textContent=(c+1)+' / '+N;$('prev').disabled=c<1;$('next').disabled=c>N-2};
+const go=(i,b='smooth')=>{c=Math.max(0,Math.min(N-1,i));d.scrollTo({left:c*d.clientWidth,behavior:b});show()};
+const fit=()=>{d.style.setProperty('--k',Math.min(d.clientWidth/1080,d.clientHeight/1920));go(c,'instant')};
+const ro=new ResizeObserver(fit);ro.observe(d);
+let t;d.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{c=Math.round(d.scrollLeft/d.clientWidth);show()},90)});
+$('prev').onclick=()=>go(c-1);$('next').onclick=()=>go(c+1);
+addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(c+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(c-1)}});
+const bg=()=>{for(const p of d.children)p.style.background=getComputedStyle(p.firstElementChild).backgroundColor;const w={cover:'#0b558a',waterline:'#0d6fae',rising:'#0d6fae'};for(const p of d.children){const q=w[p.firstElementChild.id];if(q)p.style.backgroundImage=`linear-gradient(transparent 85%,${q} 85%)`};$('mode').textContent=r.dataset.theme==='dark'?'明るく':'暗く'};
+if(!r.dataset.theme)r.dataset.theme=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';
+const mo=new MutationObserver(bg);mo.observe(r,{attributes:true,attributeFilter:['data-theme']});
+$('mode').onclick=()=>r.dataset.theme=r.dataset.theme==='dark'?'light':'dark';
+bg();fit();show();
+}</script></body></html>
