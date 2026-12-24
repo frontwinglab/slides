@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GLOEがPOKER ROOM社を子会社化｜解説スライド</title>
-<meta name="claude:search" content="GLOEがポーカールームROOTSと世界のヨコサワを運営するPOKER ROOM社を2026年12月24日に子会社化した件の解説スライド。全8ページを横にスワイプしてめくる。お金の流れの図、チップで表した金額、業績のグラフ、年表、伏せカードで示した未公表の点、出典をまとめたスマホ向け資料。ポーカーテーブル風の配色で、ライトとダークを切り替えられる。">
+<meta name="claude:search" content="GLOEがポーカールームROOTSと世界のヨコサワを運営するPOKER ROOM社を2026年12月24日に子会社化した件の解説スライド。全8ページを横にスワイプしてめくる。お金の流れの図、借金の帳消しと増資の図、業績のグラフ、年表、伏せカードで示した未公表の点、出典をまとめたスマホ向け資料。ポーカーテーブル風の配色で、ライトとダークを切り替えられる。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -88,24 +88,26 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offse
 </div></section>
 
 <style>
-.chips{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;padding:13px 0;border-top:1px solid var(--line)}
-.chips:last-of-type{border-bottom:1px solid var(--line)}
-.chips .t{font-size:13px;color:var(--sub);grid-column:1/-1}
-.chips .num{font-size:25px;line-height:1.2;white-space:nowrap}
-.stack{display:flex;gap:4px;flex-wrap:wrap}
-.chip{width:30px;height:30px;border-radius:50%;background:var(--c);border:4px dashed rgba(255,255,255,.8);flex:none}
-.chip.half{clip-path:inset(0 50% 0 0);margin-right:-15px}
-.chip.o{background:none;border:2px dashed var(--ink);opacity:.6}
-.coin{width:8px;height:8px;border-radius:50%;background:var(--gold);margin:11px 0}
+.debt{display:flex;height:74px;border-radius:8px;overflow:hidden;margin:6px 0 8px}
+.debt div{display:flex;flex-direction:column;justify-content:center;padding:0 12px;font-size:12.5px;line-height:1.35}
+.debt .num{font-size:23px;line-height:1.2}
+.debt .off{flex:35;background:var(--red);color:#17251f}
+.debt .left{flex:40;border:2px dashed var(--sub);border-left:0;border-radius:0 8px 8px 0}
+.lbl{font-size:13px;color:var(--sub);margin-top:20px}
+.cash{display:flex;height:54px;border-radius:8px;overflow:hidden;margin:6px 0 8px;width:44%}
+.cash div{flex:1;display:flex;flex-direction:column;justify-content:center;text-align:center;font-size:11.5px;line-height:1.3;color:#17251f}
+.cash b{font-size:15px}
+.sum{border-top:1px solid var(--line);margin-top:18px;padding-top:12px;font-size:14.5px}
 </style>
 <section><div class="in">
-<h2>本当の値段は、株ではなく借金の整理</h2>
-<p class="lead">チップ1枚＝1億円。株の代金は、チップにもなりません。</p>
-<div class="chips"><div class="t">株の買取り</div><div class="stack"><div class="coin"></div></div><div class="num">812円</div></div>
-<div class="chips"><div class="t">増資で入れたお金（GLOEと共同出資者が1億円ずつ）</div><div class="stack"><div class="chip" style="--c:#b98a1e"></div><div class="chip" style="--c:#5f8573"></div></div><div class="num">2億円</div></div>
-<div class="chips"><div class="t">2社が債権を買い取り、免除した額</div><div class="stack"><div class="chip" style="--c:#b8322a"></div><div class="chip" style="--c:#b8322a"></div><div class="chip" style="--c:#b8322a"></div><div class="chip half" style="--c:#b8322a"></div></div><div class="num red">3.5億円</div></div>
-<div class="chips"><div class="t">まだ残っている元本（2社が保有）</div><div class="stack"><div class="chip o"></div><div class="chip o"></div><div class="chip o"></div><div class="chip o"></div></div><div class="num">約3.97億円</div></div>
-<p class="note" style="margin-top:12px">残った元本は、株主への分配より先に返済する取り決めです。</p>
+<h2>借金3.5億円を帳消しにして、現金2億円を入れた</h2>
+<p class="lead">株は812円でも、立て直しにはこれだけ掛かっています。</p>
+<div class="lbl" style="margin-top:0">POKER ROOM社の借金</div>
+<div class="debt"><div class="off">帳消し<span class="num">3.5億円</span></div><div class="left">まだ残る<span class="num">約3.97億円</span></div></div>
+<p class="note">もともと貸していた側から、GLOEと共同出資者が借金を引き取りました。そのうち3.5億円は「返さなくていい」と免除。残りは2社への借金として残り、株主への分配より先に返します。</p>
+<div class="lbl">新しく入った現金（増資）</div>
+<div class="cash"><div style="background:var(--gold)">GLOE<b>1億円</b></div><div style="background:var(--mute)">共同出資者<b>1億円</b></div></div>
+<p class="sum">借金を減らし、現金を足した。それでもまだ、約4億円の借金が残っています。</p>
 </div></section>
 
 <section><div class="in">
@@ -213,7 +215,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offse
 <li><a href="https://coki.jp/article/column/104250/">coki の記事</a><span>株数と単価、3期分の業績、業績予想の修正</span></li>
 </ul>
 <p class="note">金額は、GLOEの適時開示を元にした各記事の数字を億円単位に丸めています。正確な数字はGLOEのIR資料をご確認ください。</p>
-<div class="log">更新履歴<br>2026年12月24日　初版を公開<br>2026年12月24日　図とグラフ中心のデザインに作り直し</div>
+<div class="log">更新履歴<br>2026年12月24日　初版を公開<br>2026年12月24日　図とグラフ中心のデザインに作り直し<br>2026年12月24日　3ページ目を借金の話に絞って作り直し</div>
 </div></section>
 
 </div>
